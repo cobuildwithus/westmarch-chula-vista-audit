@@ -1,0 +1,12 @@
+{
+  "slug": "chula-vista-audit",
+  "nodeId": "chula-vista-audit",
+  "title": "Chula Vista spending audit",
+  "shortLabel": "Chula Vista audit",
+  "question": "Where does Chula Vista's public money go, and what specific spending anomalies stand out?",
+  "tags": [
+    "civic-audit"
+  ],
+  "repoUrl": "https://github.com/cobuildwithus/westmarch-chula-vista-audit",
+  "benchmarkToolsSha": null
+}
